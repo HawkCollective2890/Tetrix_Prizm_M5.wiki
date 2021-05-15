@@ -1,7 +1,7 @@
 # Logic behind this project:<p>
 [Pitsco](https://www.pitsco.com/) sells a $109 box to allow [Tele-op](https://www.pitsco.com/TETRIX-Tele-Op-Control-Module) that works with a Works with a PS4 controller( not included ) . They want $109 (@ the time of writing) for what is essentially $5 in electronics and a really nice package & code that interfaces perfectly with the Prizm module.  
 
-Since the Prizm connects via i2c, I thought I could add the [M5 Atom Matrix ](https://shop.m5stack.com/products/atom-matrix-esp32-development-kit) to be an I2C receiver (formerly slave) device. Through research I discovered that the ESP32 I2C receiver is broken. So I gave up.
+Since the Prizm connects via i2c, I thought I could add the [M5 Atom Matrix ](https://shop.m5stack.com/products/atom-matrix-esp32-development-kit) to be an I2C receiver (formerly slave) device add the PS4 library and be done. Through research I discovered that the ESP32 I2C receiver is broken. So I gave up.
 
 Then it came to me. There are three (3) Atmega chips in the Prizm. A Transmitter ( Master ) and 2 receivers.  I do not have easy access to the the receivers, but i do to the transmitter. I could put turn it into a receiver and have the M5 act as the new master. 
 
